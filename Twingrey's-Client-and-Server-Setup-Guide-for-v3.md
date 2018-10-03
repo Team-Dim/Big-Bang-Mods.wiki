@@ -117,6 +117,5 @@ Also, you can disable the tower destruction once the golem is vanquished - perha
 
 ---
 That's it for my configuration guide, any additional fixes discovered will be added promptly, so you can always refer to this manual.
-There used to be a buggy 32-bit texture pack patch for the modpack compiled by me, but Relentless (credit goes to him on this one) just went and made a good one instead, 64 bit, grab it here:
-`http://www.mediafire.com/file/i4l2x0iyk5dbgc9/Sphax64x_-_BigBang_Mods_3.zip/file`
+There used to be a buggy 32-bit texture pack patch for the modpack compiled by me, but Relentless (credit goes to him on this one) just went and made a good one instead, 64 bit, grab it [here](http://www.mediafire.com/file/i4l2x0iyk5dbgc9/Sphax64x_-_BigBang_Mods_3.zip/file).
 The pack is intended for use with Sphax 64 bit vanilla TP, but I use it with 32 bit without any problems.
