@@ -15,7 +15,6 @@ Take care that `-XX:ParallelGCThreads=...` matches the number of threads your CP
 13. Launch the server for a test run.
 13a. Make sure you change `eula=true`  in the `eula.txt` file generated in the server folder, without it server will most likely not start!
 13b. If server fails to load, it might be that you need another forge version. SIMPLY DOWNLOADING UNIVERSAL WON'T WORK! Remember, for newer versions you may need updated libraries, so make sure you don't fall victim to this issue and download installer.
-
 14. Once the server loaded, shut it down using the `stop` command
 15. Delete the folder named `world` in the server folder.
 16. Open the server.properties file in the server folder, change the following line like this:
@@ -31,13 +30,11 @@ Take care that `-XX:ParallelGCThreads=...` matches the number of threads your CP
 `B:replaceVanillaPigs=false`
 `B:replaceVanillaRabbits=false`
 `B:replaceVanillaSheep=false`
-21. If you would like to balance MoarTinkers with PlusTiC (also do this step if you have no idea what I'm talking about, trust me). Open `/config/plustic.cfg` and set these to false:
+21. If you would like to balance MoarTinkers with PlusTiC (also do this step if you have no idea what I'm talking about, trust me). Open `\config\plustic.cfg` and set these to false:
 `B:"Enable material certusquartz_plustic"=false`
 `B:"Enable material lumium_plustic"=false`
 `B:"Enable material platinum_plustic"=false`
-**HERE I STOPPED EDITING IT**
-23. (This fix is experimental, use at your own risk) Open the "ProjectRed.cfg" in the server "config" folder, scroll to the very bottom and replace the world gen values with this:
- 
+23. (This fix is experimental, use at your own risk) Open the `ProjectRed.cfg` in the server `\config\` folder, scroll to the very bottom and replace the world gen values with this:
 "world gen" {
     B:"Copper Ore"=true
     I:"Copper Ore resistance"=-50
@@ -67,26 +64,20 @@ Take care that `-XX:ParallelGCThreads=...` matches the number of threads your CP
     B:"Volcano retrogen"=false
     B:Volcanos=true
 }
-
-24. (Optional) Open battletowers.cfg and change the line 57 I:"Minimum Distance between 2 BattleTowers"= to some greater value. These ugly towers dot the landscape everywhere, while they are supposed to be rare, like dungeons or something. Good setting is 1500 blocks, but I use 1200, as in I:"Minimum Distance between 2 BattleTowers"=1200
-
+24. (Optional) Open `battletowers.cfg` and change the line 57 `I:"Minimum Distance between 2 BattleTowers"=` to some greater value. These ugly towers dot the landscape everywhere, while they are supposed to be rare, like dungeons or something. Good setting is 1500 blocks, but I use 1200, as in `I:"Minimum Distance between 2 BattleTowers"=1200`
 Also, you can disable the tower destruction once the golem is vanquished - perhaps you may want to make one your home or take it apart for materials, or make a mob farm out of it.
-
-25. (Optional but very useful) Open ftbutilities.cfg, find line 42, should be "D:backup_timer=2.0" This means that server is backed up every hour; due to the nature of my tests, I needed more, so I changed it to "D:backup_timer=0.5" for backup interval of 30 minutes.
-
-26. (If your server has people playing with 8G RAM or less) Open randompatches.cfg and change line 89 "I:readTimeout=" to something like 600 (10 minutes to connect to server). Be careful with this setting on larger servers!
-
-27. There was a problem with Nether Quartz chicken - it didn't spawn in Nether, in short. But it should've. Partly the problem was probably with NetherEx, adding biomes to the hellish plane, so that ended up ruining the precious Quartz Chicken spawn chance. But you can make them spawn in Overworld with this simple setting - open config/chickens/chikens.json and change (line 309) "spawn_type": "HELL" to "spawn_type": "NORMAL"
-27a. Also, the overworld chicken spawn is reduced by roosters. These come from mod Hatchery, and are not very popular; to tune down the spawn rates open the /config/hatchery/hatchery.cfg and change I:"Rooster Spawn Chance Probability"=10 to something like I:"Rooster Spawn Chance Probability"=3
+25. (Optional but very useful) Open `ftbutilities.cfg`, find line 42, should be `D:backup_timer=2.0` This means that server is backed up every hour; due to the nature of my tests, I needed more, so I changed it to `D:backup_timer=0.5` for backup interval of 30 minutes.
+26. (If your server has people playing with 8G RAM or less) Open `randompatches.cfg` and change line 89 `I:readTimeout=` to something like 600 (10 minutes to connect to server). Be careful with this setting on larger servers!
+27. There was a problem with Nether Quartz chicken - it didn't spawn in Nether, in short. But it should've. Partly the problem was probably with NetherEx, adding biomes to the hellish plane, so that ended up ruining the precious Quartz Chicken spawn chance. But you can make them spawn in Overworld with this simple setting - open `\config\chickens\chikens.json` and change (line 309) `"spawn_type": "HELL"` to `"spawn_type": "NORMAL"`
+27a. Also, the overworld chicken spawn is reduced by roosters. These come from mod Hatchery, and are not very popular; to tune down the spawn rates open the /config/hatchery/hatchery.cfg and change `I:"Rooster Spawn Chance Probability"=10` to something like `I:"Rooster Spawn Chance Probability"=3`
 28. Now that the server is done, it is time to start it! Let it generate the world properly now; make sure you did not forget the step number 15!
 29. There are additional client fixes, which you can change in Mod Options in the client main menu; the main ones are these
 29a. RPGhud provides a compass at the top of the screen, which may (or may not) appear over some monster's names. To turn it off, select the appropriate setting in the RPGhud options.
 29b. While you're are at it, you might as well disable pickup widget (bugged in current version).
-
 29c. By default mod Neat shows all creatures' health bars above their heads, akin to MOBA-like games; if that is immersion breaking for you, or you don't like it, you can turn it off; select Neat in ModOptions and turn on the option 'only show health bar for entity looked at' (or something like that, you'll see)
 29d. If you are struggling with low fps, go to Optifine Animation settings, and turn off animated terrain. For some reason, minecraft pre-caches all animated blocks in the game, i. e. stuffs them into your video memory. While it works fine for unmodded minecraft, it does terrible things to mid-range GPU's with modded minecraft - so turn these off and watch as your fps goes beyond 100 easily. You can disable it both in OptiFine or FoamFix.
 ---
-Thats it for my configuration guide, any additional fixes discovered will be added promptly, so you can always refer to this manual.
+That's it for my configuration guide, any additional fixes discovered will be added promptly, so you can always refer to this manual.
 There used to be a buggy 32-bit texture pack patch for the modpack compiled by me, but Relentless (credit goes to him on this one) just went and made a good one instead, 64 bit, grab it here:
-http://www.mediafire.com/file/i4l2x0iyk5dbgc9/Sphax64x_-_BigBang_Mods_3.zip/file
+`http://www.mediafire.com/file/i4l2x0iyk5dbgc9/Sphax64x_-_BigBang_Mods_3.zip/file`
 The pack is intended for use with Sphax 64 bit vanilla TP, but I use it with 32 bit without any problems.
