@@ -2,59 +2,41 @@
 2. Download the server pack from CurseForge, preference goes obviously to latest version packs, so if you want to play let's say V12, but there is no server pack for it - you download the server for V11; once downloaded, you extract the server pack to a folder (this is obvious).
 3. Enter the launch parameters for minecraft in Twitch, we recommend using these ones: 
 `-XX:+UnlockExperimentalVMOptions -XX:+UseBiasedLocking -XX:+UseLargePages -XX:ParallelGCThreads=... -XX:+UseConcMarkSweepGC -XX:CMSInitiatingOccupancyFraction=15 -XX:-UseAdaptiveSizePolicy -XX:+ExplicitGCInvokesConcurrent -Dfml.readTimeout=600`
-
-Take care that "-XX:ParallelGCThreads=..." matches the number of threads your CPU has, so on 4-core cpu with 4 threads you should set so "-XX:ParallelGCThreads=4" but with hyper-threading it should be 8 then.
-
+Take care that `-XX:ParallelGCThreads=...` matches the number of threads your CPU has, so on 4-core cpu with 4 threads you should set so `-XX:ParallelGCThreads=4` but with hyper-threading it should be 8 then.
 4. Download preffered version of Optifine, throw it in client mods (The one author of this guide is using is OptiFine_1.12.2_HD_U_E1)
 5. Launch the client until it is finished loading
 6. Close the client
-7. Open client folder, go to \config\ProjectE , find the file mapping.cfg
+7. Open client folder, go to `\config\ProjectE` , find the file `mapping.cfg`
 8. Change the following value to true:
-B:pregenerate=true
-
+`B:pregenerate=true`
 10. Launch the client again, and start a single player world. Wait until the world loads.
 11. Close the client again.
 12. Go to server folder and delete the mods folder; copy and put the client mods folder in its place, take out the Optifine mod (it is only for client).
 13. Launch the server for a test run.
-13a. Make sure you change "eula=true"  in the eula.txt file generated in the server folder, without it server will most likely not start!
+13a. Make sure you change `eula=true`  in the `eula.txt` file generated in the server folder, without it server will most likely not start!
 13b. If server fails to load, it might be that you need another forge version. SIMPLY DOWNLOADING UNIVERSAL WON'T WORK! Remember, for newer versions you may need updated libraries, so make sure you don't fall victim to this issue and download installer.
 
-14. Once the server loaded, shut it down using the "stop" command
-15. Delete the folder named "world" in the server folder.
+14. Once the server loaded, shut it down using the `stop` command
+15. Delete the folder named `world` in the server folder.
 16. Open the server.properties file in the server folder, change the following line like this:
-
-level-type=BIOMESOP
- 
+`level-type=BIOMESOP`
 17. Now open the BaseMetals.cfg in the \config\ folder, change these values to false:
-
-    B:thermal_expansion=false
-
-	B:tinkers_construct_integration=false
-
-18. Go back to config folder, now open ProjectE folder, and edit "mapping.cfg", do the same thing done to it in step 8 for client.
-19. Copy the file "pregenerated_emc.json" from the client folder\config\ProjectE to server folder\config\ProjectE
-20. Go back to server/config/ folder, edit animania.cfg and set all of these to false:
-
- B:replaceVanillaChickens=false
-
- B:replaceVanillaCows=false
-
- B:replaceVanillaPigs=false
-
- B:replaceVanillaRabbits=false
-
- B:replaceVanillaSheep=false
-
- 21. If you would like to balance MoarTinkers with PlusTiC (also do this step if you have no idea what I'm talking about, trust me). Open /config/plustic.cfg and set these to false:
- 
-    B:"Enable material certusquartz_plustic"=false
-	
-	B:"Enable material lumium_plustic"=false
-	
-	B:"Enable material platinum_plustic"=false
-	
-	
- 23. (This fix is experimental, use at your own risk) Open the "ProjectRed.cfg" in the server "config" folder, scroll to the very bottom and replace the world gen values with this:
+`B:thermal_expansion=false`
+`B:tinkers_construct_integration=false`
+18. Go back to config folder, now open `\config\ProjectE\` folder, and edit `mapping.cfg`, do the same thing done to it in step 8 for client.
+19. Copy the file `pregenerated_emc.json` from the client folder `\config\ProjectE\` to server folder `\config\ProjectE\`
+20. Go back to `\server\config\` folder, edit animania.cfg and set all of these to false:
+`B:replaceVanillaChickens=false`
+`B:replaceVanillaCows=false`
+`B:replaceVanillaPigs=false`
+`B:replaceVanillaRabbits=false`
+`B:replaceVanillaSheep=false`
+21. If you would like to balance MoarTinkers with PlusTiC (also do this step if you have no idea what I'm talking about, trust me). Open `/config/plustic.cfg` and set these to false:
+`B:"Enable material certusquartz_plustic"=false`
+`B:"Enable material lumium_plustic"=false`
+`B:"Enable material platinum_plustic"=false`
+**HERE I STOPPED EDITING IT**
+23. (This fix is experimental, use at your own risk) Open the "ProjectRed.cfg" in the server "config" folder, scroll to the very bottom and replace the world gen values with this:
  
 "world gen" {
     B:"Copper Ore"=true
