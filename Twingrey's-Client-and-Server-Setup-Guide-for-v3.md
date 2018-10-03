@@ -4,7 +4,8 @@
 
 3. Enter the launch parameters for minecraft in Twitch, we recommend using these ones:
 
-```-XX:+UnlockExperimentalVMOptions -XX:+UseBiasedLocking -XX:+UseLargePages -XX:ParallelGCThreads=... -XX:+UseConcMarkSweepGC -XX:CMSInitiatingOccupancyFraction=15 -XX:-UseAdaptiveSizePolicy -XX:+ExplicitGCInvokesConcurrent -Dfml.readTimeout=600```
+``-XX:+UnlockExperimentalVMOptions -XX:+UseBiasedLocking -XX:+UseLargePages -XX:ParallelGCThreads=... -XX:+UseConcMarkSweepGC -XX:CMSInitiatingOccupancyFraction=15 -XX:-UseAdaptiveSizePolicy -XX:+ExplicitGCInvokesConcurrent -Dfml.readTimeout=600``
+
 > Take care that `-XX:ParallelGCThreads=...` matches the number of threads your CPU has, so on 4-core cpu with 4 threads you should set so `-XX:ParallelGCThreads=4` but with hyper-threading it should be 8 then.
 
 4. **(OPTIONAL BUT RECOMMENDED)** Download preffered version of Optifine, throw it in client mods (The one author of this guide is using is OptiFine_1.12.2_HD_U_E1)
@@ -59,7 +60,8 @@ B:tinkers_construct_integration=false`
 
 21. **(This fix is experimental, use at your own risk)** Open the `ProjectRed.cfg` in the server `\config\` folder, scroll to the very bottom and replace the world gen values with this:
 
-`"world gen" {
+```
+"world gen" {
     B:"Copper Ore"=true
     I:"Copper Ore resistance"=-50
     B:"Copper Ore retrogen"=false
@@ -87,7 +89,8 @@ B:tinkers_construct_integration=false`
     I:"Volcano resistance"=-50
     B:"Volcano retrogen"=false
     B:Volcanos=true
-}`
+}
+```
 
 22. **(Optional)** Open `battletowers.cfg` and change the line 57 `I:"Minimum Distance between 2 BattleTowers"=` to some greater value. These ugly towers dot the landscape everywhere, while they are supposed to be rare, like dungeons or something. Good setting is 1500 blocks, but I use 1200, as in `I:"Minimum Distance between 2 BattleTowers"=1200`
 Also, you can disable the tower destruction once the golem is vanquished - perhaps you may want to make one your home or take it apart for materials, or make a mob farm out of it.
