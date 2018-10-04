@@ -47,10 +47,15 @@
 18. Copy the file `pregenerated_emc.json` from the client folder `\config\ProjectE\` to server folder `\config\ProjectE\`
 
 19. Go back to `\server\config\` folder, edit animania.cfg and set all of these to false:
+
 `B:replaceVanillaChickens=false`
+
 `B:replaceVanillaCows=false`
+
 `B:replaceVanillaPigs=false`
+
 `B:replaceVanillaRabbits=false`
+
 `B:replaceVanillaSheep=false`
 
 20. If you would like to balance MoarTinkers with PlusTiC (also do this step if you have no idea what I'm talking about, trust me). Open `\config\plustic.cfg` and set these to false:
