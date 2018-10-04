@@ -175,7 +175,7 @@ Also, you can disable the tower destruction once the golem is vanquished - perha
 
 25. There was a problem with Nether Quartz chicken - it didn't spawn in Nether, in short. But it should've. Partly the problem was probably with NetherEx, adding biomes to the hellish plane, so that ended up ruining the precious Quartz Chicken spawn chance. But you can make them spawn in Overworld with this simple setting - open `\config\chickens\chikens.json` and change (line 309) `"spawn_type": "HELL"` to `"spawn_type": "NORMAL"`
 
-26. Also, the overworld chicken spawn is reduced by roosters. These come from mod Hatchery, and are not very popular; to tune down the spawn rates open the /config/hatchery/hatchery.cfg and change `I:"Rooster Spawn Chance Probability"=10` to something like `I:"Rooster Spawn Chance Probability"=3`
+26. Also, the overworld chicken spawn is reduced by roosters. These come from mod Hatchery, and are not very popular; to tune down the spawn rates open the `/config/hatchery/hatchery.cfg` and change `I:"Rooster Spawn Chance Probability"=10` to something like `I:"Rooster Spawn Chance Probability"=3`
 
 27. Now that the server is done, it is time to start it! Let it generate the world properly now; make sure you did not forget the step number 15!
 
