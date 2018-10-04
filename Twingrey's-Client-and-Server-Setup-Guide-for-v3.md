@@ -8,7 +8,7 @@
 
 > Take care that `-XX:ParallelGCThreads=...` matches the number of threads your CPU has, so on 4-core cpu with 4 threads you should set so `-XX:ParallelGCThreads=4` but with hyper-threading it should be 8 then.
 
-4. **(OPTIONAL BUT RECOMMENDED)** Download preffered version of Optifine, throw it in client mods (The one author of this guide is using is OptiFine_1.12.2_HD_U_E1)
+4. **(OPTIONAL BUT RECOMMENDED)** Download preferred version of Optifine, throw it in client mods (the one author of this guide is using is OptiFine_1.12.2_HD_U_E1).
 
 5. Launch the client until it is finished loading
 
