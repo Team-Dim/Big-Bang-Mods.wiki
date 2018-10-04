@@ -54,6 +54,7 @@
 `B:replaceVanillaSheep=false`
 
 20. If you would like to balance MoarTinkers with PlusTiC (also do this step if you have no idea what I'm talking about, trust me). Open `\config\plustic.cfg` and set these to false:
+
 `B:"Enable material certusquartz_plustic"=false`
 `B:"Enable material lumium_plustic"=false`
 `B:"Enable material platinum_plustic"=false`
