@@ -39,8 +39,8 @@
 
 16. Now open the `BaseMetals.cfg` in the `config` folder, change these values to false:
 
-`B:thermal_expansion=false
-B:tinkers_construct_integration=false`
+`B:thermal_expansion=false`
+`B:tinkers_construct_integration=false`
 
 17. Open `config\ProjectE\` folder, and edit `mapping.cfg`, do the same thing done to it in step 8 for client.
 
