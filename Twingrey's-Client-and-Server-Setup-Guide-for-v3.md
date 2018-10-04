@@ -56,8 +56,12 @@
 20. If you would like to balance MoarTinkers with PlusTiC (also do this step if you have no idea what I'm talking about, trust me). Open `\config\plustic.cfg` and set these to false:
 
 `B:"Enable material certusquartz_plustic"=false`
+
 `B:"Enable material lumium_plustic"=false`
+
 `B:"Enable material platinum_plustic"=false`
+
+`B:"Enable material psigem"=false`
 
 21. **(This fix is experimental, use at your own risk)** Open the `ProjectRed.cfg` in the server `\config\` folder, scroll to the very bottom and replace the world gen values with this:
 
