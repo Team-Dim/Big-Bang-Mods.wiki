@@ -68,6 +68,70 @@
 
 `B:"Enable material psigem"=false`
 
+And set these to false within the moartinkers.cfg:
+
+`B:"Allow Awakened Draconium Material"=false`
+
+`B:"Allow Chaotic Draconium Material"=false`
+
+`B:"Allow Conductive Iron Material"=false`
+
+`B:"Allow Constantan Material"=false`
+
+`B:"Allow Dark Matter Material"=false`
+
+`B:"Allow Dark Steel Material"=false`
+
+`B:"Allow Electrical Steel Material"=false`
+
+`B:"Allow Elementium Material"=false`
+
+`B:"Allow Enchanted Metal Material"=false`
+
+`B:"Allow Enderium Material"=false`
+
+`B:"Allow Energetic Alloy Material"=false`
+
+`B:"Allow Fluix Material"=false`
+
+`B:"Allow Invar Material"=false`
+
+`B:"Allow Iridium Material"=false`
+
+`B:"Allow Manasteel Material"=false`
+
+`B:"Allow Mica Material"=false`
+
+`B:"Allow Nickel Material"=false`
+
+`B:"Allow Osmium Material"=false`
+
+`B:"Allow Psimetal Material"=false`
+
+`B:"Allow Pulsating Iron Material"=false`
+
+`B:"Allow Red Matter Material"=false`
+
+`B:"Allow Redstone Alloy Material"=false`
+
+`B:"Allow Refined Glowstone Material"=false`
+
+`B:"Allow Refined Obsidian Material"=false`
+
+`B:"Allow Ruby Material"=false`
+
+`B:"Allow Sapphire Material"=false`
+
+`B:"Allow Signalum Material"=false`
+
+`B:"Allow Soularium Material"=false`
+
+`B:"Allow Terrasteel Material"=false`
+
+`B:"Allow Titanium Material"=false`
+
+`B:"Allow Wyvern Draconium Material"=false`
+
 21. **(This fix is experimental, use at your own risk)** Open the `ProjectRed.cfg` in the server `\config\` folder, scroll to the very bottom and replace the world gen values with this:
 
 ```
