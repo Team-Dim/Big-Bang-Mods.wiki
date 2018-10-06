@@ -35,6 +35,10 @@ The following steps are optionally , but is recommended.
 
 5. Goto [OptiFine.net](https://optifine.net/downloads) and download its installer. Extract it AS A MOD and save it to somewhere you can open later.
    
+6. Click the three dots on your profile and `open folder` ![Imgur](https://i.imgur.com/n0vhbrJ.png)
+   
+7. Place your OptiFine_MOD.jar into the `mods` folder
+   
 
 # Guide of selecting modpack version for Twitch Launcher
 In Twitch Launcher , BigBangMods is divided into 3 stages:
