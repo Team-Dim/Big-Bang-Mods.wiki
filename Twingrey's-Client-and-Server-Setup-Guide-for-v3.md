@@ -179,7 +179,7 @@ Also, you can disable the tower destruction once the golem is vanquished - perha
 
 27. Now that the server is done, it is time to start it! Let it generate the world properly now; make sure you did not forget the step number 15!
 
-28. There are additional client fixes, which you can change in Mod Options in the client main menu; the main ones are these
+28. There are additional client fixes, which you can change in Mod Options in the client main menu; the main ones are provided further, as steps 29 to 32.
 
 29. RPGhud provides a compass at the top of the screen, which may (or may not) appear over some monster's names. To turn it off, select the appropriate setting in the RPGhud options.
 
