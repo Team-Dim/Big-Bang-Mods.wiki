@@ -29,7 +29,7 @@
    ```
     -XX:ParallelGCThreads=# -XX:+UnlockExperimentalVMOptions -XX:+UseBiasedLocking -XX:+UseLargePages -XX:+UseConcMarkSweepGC -XX:CMSInitiatingOccupancyFraction=15 -XX:-UseAdaptiveSizePolicy -XX:+ExplicitGCInvokesConcurrent -Dfml.readTimeout=600
    ```
-   **REPLACE `<#>` WITH THE AMOUNT OF LOGICAL PROCESSORS YOU HAVE! e.g. -XX:ParallelGCThreads=4**
+   **REPLACE `#` WITH THE AMOUNT OF LOGICAL PROCESSORS YOU HAVE!** e.g. `-XX:ParallelGCThreads=4`
 
 [Here](https://support.microsoft.com/en-gb/help/4026757/windows-10-find-out-how-many-cores-your-processor-has) is an official guide for how to find your logical cores.
 
